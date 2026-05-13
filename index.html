@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <title>المملكة العربية السعودية | الفخر والطموح</title>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body onload="timeBasedGreeting()">
+
+    <header class="navbar">
+        <div class="logo">المملكة 2030</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#top">الرئيسية</a></li>
+                <li><a href="cities.html">مدن المستقبل</a></li>
+                <li><a href="statistics.html">الإحصائيات</a></li>
+                <li><a href="#contact-section"> من أنا؟</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero-section">
+        <h1 id="welcome-msg">مرحباً بك</h1>
+        <p id="sub-text">موقع يستعرض عظمة الوطن بين الماضي العريق والمستقبل الطموح.</p>
+        <button class="action-btn" onclick="showFact()">معلومة سريعة</button>
+    </div>
+
+    <div class="content-area">
+        <section id="vision">
+            <h2>رؤية 2030</h2>
+            <p>رحلة تحول وطني تهدف لبناء مجتمع حيوي واقتصاد مزدهر، يقوده طموح القيادة وسواعد الشعب.</p>
+        </section>
+
+        <section class="image-showcase">
+            <h2>معالم وطنية</h2>
+            <div class="grid-container">
+                <img src="Al-Ula.webp" alt="Al-Ula">
+                <img src="Riyadh.webp" alt="Riyadh">
+            </div>
+        </section>
+
+        <section id="contact-section" class="contact-box">
+            <h2>من أنا ؟ </h2>
+            <p><strong>الاسم:</strong> زينب نافل</p>
+            <hr>
+            <p>ختاماً، هذا الموقع هو مساحة لمشاركة الفخر بوطننا العظيم. شكراً لأنكِ كنتِ جزءاً من هذه التجربة.</p>
+        </section>
+    </div>
+
+    <script>
+        function timeBasedGreeting() {
+            const now = new Date();
+            const hours = now.getHours();
+            let message = (hours < 12) ? "صباح الخير! أهلاً بكِ في موقعنا الوطني." : "مساء الخير! استمتعي برحلتكِ في الموقع.";
+            alert(message);
+            document.getElementById("welcome-msg").innerHTML = (hours < 12 ? "صباح الخير" : "مساء الخير");
+        }
+
+        function showFact() {
+            const text = document.getElementById("sub-text");
+            text.innerHTML = "هل تعلمين؟ المملكة تضم أكبر حقل نفط في العالم وأكبر واحة نخيل أيضاً!";
+            text.style.color = "#f9d342";
+        }
+    </script>
+</body>
+</html>

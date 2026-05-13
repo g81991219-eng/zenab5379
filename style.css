@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+.navbar {
+    background-color: #2d5a27;
+    color: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links { list-style: none; padding: 0; margin: 0; }
+.nav-links li { display: inline; margin-left: 20px; }
+.nav-links a { color: white; text-decoration: none; font-weight: bold; }
+
+.hero-section {
+    background-color: #2d5a27;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.action-btn {
+    background-color: #f9d342;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.content-area { max-width: 800px; margin: 40px auto; padding: 20px; line-height: 1.6; }
+
+.grid-container { display: flex; gap: 10px; justify-content: center; }
+.grid-container img { width: 45%; border-radius: 10px; }
+
+.contact-box {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-top: 40px;
+    text-align: center;
+}
+
+/* تنسيق الجدول */
+.table-container { max-width: 800px; margin: 50px auto; background: #fff; padding: 20px; border-radius: 15px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 15px; border-bottom: 1px solid #ddd; text-align: center; }
+th { background: #2d5a27; color: white; }
